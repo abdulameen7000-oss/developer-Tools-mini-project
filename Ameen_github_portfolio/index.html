@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mahesh Pedasingu — computer science student and aspiring aerospace software engineer.">
+  <title>Mahesh Pedasingu | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mahesh home">MP<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+      <a href="#learning">Goals</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">COMPUTER SCIENCE & ENGINEERING · STUDENT DEVELOPER</p>
+        <h1>Building software<br>for <span>big ideas.</span></h1>
+        <p class="intro">I'm Mahesh, a computer science student interested in Python, C++, AI, simulation, robotics and aerospace technology. I learn by building, testing and improving real projects.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore projects</a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="orbit-art" aria-label="Decorative orbital illustration" role="img">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet"></div><span class="satellite"></span>
+        <span class="orbit-label">IDEAS → ENGINEERING</span>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / PROFILE</p><h2>Curious by design.</h2></div>
+      <div class="about-grid">
+        <p class="large-copy">My long-term goal is to become an engineer who can help build advanced technology for science and space exploration.</p>
+        <div class="panel">
+          <p>I enjoy understanding how programming, mathematics and physics come together in practical systems. My current focus is strengthening programming fundamentals and creating projects that make complex ideas easier to explore.</p>
+          <p class="muted">Student · India · Open to learning and collaboration</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills in progress.</h2></div>
+      <div class="skill-grid">
+        <article class="skill"><span>01</span><h3>Programming</h3><p>Python · C · C++ fundamentals</p></article>
+        <article class="skill"><span>02</span><h3>Web development</h3><p>HTML · CSS · JavaScript</p></article>
+        <article class="skill"><span>03</span><h3>Engineering</h3><p>Simulation · numerical thinking · Git</p></article>
+        <article class="skill"><span>04</span><h3>Exploration</h3><p>AI · robotics · computer vision · space systems</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects & experiments.</h2><p class="muted">Small, explainable demonstrations included with source code in this repository.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-top"><span>PYTHON / 01</span><span>01</span></div><h3>Orbital Mechanics Calculator</h3><p>Calculate circular-orbit speed, orbital period and altitude using basic two-body equations.</p><a href="projects/python/orbital-calculator/README.md">Project documentation ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>PYTHON / 02</span><span>02</span></div><h3>Rocket Landing Data Analyzer</h3><p>Analyze sample vertical-landing telemetry and report speed, altitude and touchdown status.</p><a href="projects/python/landing-analyzer/README.md">Project documentation ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>WEB / 01</span><span>03</span></div><h3>Solar System Explorer</h3><p>A responsive educational page introducing the planets and their order from the Sun.</p><a href="projects/web/solar-system/index.html">Open demo ↗</a></article>
+        <article class="project-card"><div class="project-top"><span>WEB / 02</span><span>04</span></div><h3>Black Hole Field Notes</h3><p>A clean science article layout explaining the event horizon and accretion disk.</p><a href="projects/web/black-hole/index.html">Open demo ↗</a></article>
+        <article class="project-card featured"><div class="project-top"><span>AI-ASSISTED / 01</span><span>05</span></div><h3>AI Study Planner</h3><p>A lightweight planner that turns a subject list and available study time into a structured session plan.</p><a href="projects/ai/study-planner/README.md">Project documentation ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section learning" id="learning">
+      <div class="section-heading"><p class="eyebrow">04 / DIRECTION</p><h2>What I'm working toward.</h2></div>
+      <ul class="goal-list"><li><span>01</span>Strengthen Python, C and C++ through consistent practice.</li><li><span>02</span>Build physics-based simulations and understand the mathematics behind them.</li><li><span>03</span>Explore AI, robotics and autonomous systems through practical experiments.</li><li><span>04</span>Contribute to meaningful engineering projects in aerospace and space science.</li></ul>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">05 / CONTACT</p><h2>Let's build something<br><span>worth exploring.</span></h2>
+      <p>For project discussions, learning opportunities or collaboration:</p>
+      <div class="contact-links">
+        <a href="https://github.com/maheshpedasingu" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn — add your profile URL ↗</a>
+        <a href="mailto:your.email@example.com">Email — replace with your email ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Mahesh Pedasingu</span><span>Learning · Building · Iterating</span></footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
